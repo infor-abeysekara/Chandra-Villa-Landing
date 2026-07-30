@@ -4,15 +4,9 @@ A beautifully designed, premium landing page for **Chandra Villa**, a luxury tou
 
 **🌐 Live Demo:** [https://chandrademovilla.lumnixsolutions.site](https://chandrademovilla.lumnixsolutions.site/)
 
-## 📸 Screenshots
-*(You can add your screenshots here later)*
-<details>
-<summary>Click to view screenshots</summary>
+## 📸 Screenshot
 
-![Home Page](public/images/home-screenshot.jpg)
-![Gallery](public/images/gallery-screenshot.jpg)
-
-</details>
+![Chandra Villa Landing Page](public/images/image.png)
 
 ## ✨ Features
 
