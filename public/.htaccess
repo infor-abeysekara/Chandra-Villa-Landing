@@ -1,0 +1,9 @@
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  # Allow access to _next directory
+  RewriteRule ^_next/ - [L]
+</IfModule>
+
+# Ensure CSS and JS files are served with correct MIME types
+AddType text/css .css
+AddType application/javascript .js

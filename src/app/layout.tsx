@@ -10,9 +10,6 @@ const playfair = Playfair_Display({ subsets: ["latin"], variable: "--font-playfa
 export const metadata: Metadata = {
   title: "Chandra Villa | Premium Stay in Ambalangoda",
   description: "Experience luxury and authentic Sri Lankan charm at Chandra Villa, Ambalangoda.",
-  icons: {
-    icon: '/icon.png',
-  }
 };
 
 export default function RootLayout({
