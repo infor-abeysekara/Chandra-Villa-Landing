@@ -2,6 +2,18 @@
 
 A beautifully designed, premium landing page for **Chandra Villa**, a luxury tourist accommodation located in Ambalangoda, Sri Lanka. This project was built to provide an elegant and fast user experience to showcase the villa's amenities, gallery, and booking inquiries.
 
+**🌐 Live Demo:** [https://chandrademovilla.lumnixsolutions.site](https://chandrademovilla.lumnixsolutions.site/)
+
+## 📸 Screenshots
+*(You can add your screenshots here later)*
+<details>
+<summary>Click to view screenshots</summary>
+
+![Home Page](public/images/home-screenshot.jpg)
+![Gallery](public/images/gallery-screenshot.jpg)
+
+</details>
+
 ## ✨ Features
 
 - **Modern & Premium Design**: Custom CSS with tropical color palettes and elegant typography (Playfair Display & Inter).
